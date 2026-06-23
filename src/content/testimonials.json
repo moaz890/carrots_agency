@@ -1,0 +1,42 @@
+[
+  {
+    "id": "t1",
+    "quote": "Before working with Carrots Agency, we had no digital presence. After launching our website, we started receiving serious property inquiries directly through the site within the first month. The quality of leads improved dramatically.",
+    "author": "Sky Construction Real Estate",
+    "role": "Real Estate Developer",
+    "industry": "real-estate",
+    "projectId": "skyfall"
+  },
+  {
+    "id": "t2",
+    "quote": "Patients now find my clinic through Google searches I never would have appeared in before. The website built by Carrots Agency is professional, loads fast, and the online booking system has genuinely reduced the load on my reception team.",
+    "author": "Prof. Mohamed Rabea Khairy",
+    "role": "ENT Professor, Cairo University",
+    "industry": "healthcare",
+    "projectId": "dr-khairy"
+  },
+  {
+    "id": "t3",
+    "quote": "I now have patients booking appointments online from my three clinic branches without any phone calls. The website reflects the seriousness of my work and the response from patients has been excellent.",
+    "author": "Prof. Kalmoush",
+    "role": "General Surgery, Al-Azhar University",
+    "industry": "healthcare",
+    "projectId": "kalmoush"
+  },
+  {
+    "id": "t4",
+    "quote": "Our hospital needed a digital face that matched the quality of care we provide. Carrots Agency delivered exactly that — a professional website that builds patient trust before they even walk through our doors.",
+    "author": "Salah Salem Specialist Hospital",
+    "role": "Hospital Administration",
+    "industry": "healthcare",
+    "projectId": "salah-salem"
+  },
+  {
+    "id": "t5",
+    "quote": "The website positions our firm with the authority clients expect from a serious legal practice. We receive consultation requests through the site now — clients arrive already trusting us.",
+    "author": "Law Office",
+    "role": "Senior Attorney",
+    "industry": "legal",
+    "projectId": "lawyer-office"
+  }
+]

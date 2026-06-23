@@ -1,0 +1,67 @@
+[
+  {
+    "id": "skyfall",
+    "name": "Sky Construction Real Estate",
+    "slug": "skyfall",
+    "industry": "Real Estate",
+    "industryTag": "real-estate",
+    "description": "A full-featured bilingual real estate platform for one of Cairo's growing construction companies. Built to showcase property listings, attract qualified leads, and establish a premium digital brand.",
+    "image": "/images/portfolio/skyfall.png",
+    "liveUrl": "https://sky-construction.vercel.app/en",
+    "caseStudyUrl": "/case-studies/skyfall",
+    "tech": ["Next.js", "TypeScript", "TailwindCSS", "SEO"],
+    "featured": true
+  },
+  {
+    "id": "dr-khairy",
+    "name": "Prof. Mohamed Rabea Khairy",
+    "slug": "dr-khairy",
+    "industry": "Healthcare",
+    "industryTag": "healthcare",
+    "description": "A bilingual medical platform for a senior ENT Professor at Cairo University. Features online appointment booking, patient education content, medical video library, and strong local SEO.",
+    "image": "/images/portfolio/dr-khairy.png",
+    "liveUrl": "https://dr-khairy.vercel.app",
+    "caseStudyUrl": "/case-studies/dr-khairy",
+    "tech": ["Next.js", "TypeScript", "TailwindCSS", "Medical SEO"],
+    "featured": true
+  },
+  {
+    "id": "kalmoush",
+    "name": "Prof. Kalmoush — General Surgery",
+    "slug": "kalmoush",
+    "industry": "Healthcare",
+    "industryTag": "healthcare",
+    "description": "A comprehensive bilingual website for a General Surgery Professor at Al-Azhar University. Includes multi-branch clinic management, online booking across 3 locations, patient case studies, and conference listings.",
+    "image": "/images/portfolio/kalmoush.png",
+    "liveUrl": "https://drkalmoush.vercel.app/ar",
+    "caseStudyUrl": "/case-studies/kalmoush",
+    "tech": ["Next.js", "TypeScript", "TailwindCSS", "SEO"],
+    "featured": true
+  },
+  {
+    "id": "salah-salem",
+    "name": "Salah Salem Specialist Hospital",
+    "slug": "salah-salem",
+    "industry": "Healthcare",
+    "industryTag": "healthcare",
+    "description": "A full hospital platform with department listings, doctor profiles, appointment booking, and a patient portal. Positioned the hospital as a trusted community healthcare provider in Cairo.",
+    "image": "/images/portfolio/salah-salem.png",
+    "liveUrl": "https://specialized-hospita-landing-page.vercel.app",
+    "caseStudyUrl": "/case-studies/salah-salem",
+    "tech": ["Next.js", "TypeScript", "TailwindCSS", "SEO"],
+    "featured": false
+  },
+  {
+    "id": "lawyer-office",
+    "name": "Law Office",
+    "slug": "lawyer-office",
+    "industry": "Legal",
+    "industryTag": "legal",
+    "description": "A premium dark-themed bilingual website for an established Egyptian law firm. Features practice area pages, attorney profiles, consultation booking, and trust signals that convert visitors into paying clients.",
+    "image": "/images/portfolio/lawyer-office.png",
+    "liveUrl": "https://lawyer-office-bice.vercel.app",
+    "caseStudyUrl": "/case-studies/lawyer-office",
+    "tech": ["Next.js", "TypeScript", "TailwindCSS", "SEO"],
+    "featured": true
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "caseStudies": "Case Studies",
+    "services": "Services",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "about": "About",
+    "bookConsultation": "Book Free Consultation"
+  },
+  "footer": {
+    "tagline": "We build websites that help businesses get more customers.",
+    "rights": "All rights reserved.",
+    "services": "Services",
+    "company": "Company"
+  },
+  "cta": {
+    "bookConsultation": "Book Free Consultation",
+    "viewWork": "View Our Work",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us"
+  }
+}

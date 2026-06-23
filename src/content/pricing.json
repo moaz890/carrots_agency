@@ -1,0 +1,42 @@
+{
+  "packages": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "Ideal for individuals",
+      "features": [
+        "Landing Page",
+        "Mobile Responsive",
+        "Contact Form"
+      ],
+      "highlighted": false,
+      "ctaLabel": "Get Started"
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "tagline": "Ideal for businesses",
+      "features": [
+        "Multi-page Website",
+        "SEO Setup",
+        "Blog"
+      ],
+      "highlighted": true,
+      "ctaLabel": "Most Popular"
+    },
+    {
+      "id": "authority",
+      "name": "Authority",
+      "tagline": "Ideal for businesses focused on growth",
+      "features": [
+        "Advanced Website",
+        "SEO Strategy",
+        "Blog System",
+        "Content Structure",
+        "Analytics Setup"
+      ],
+      "highlighted": false,
+      "ctaLabel": "Get Authority"
+    }
+  ]
+}

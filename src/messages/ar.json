@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "portfolio": "أعمالنا",
+    "caseStudies": "دراسات الحالة",
+    "services": "الخدمات",
+    "pricing": "الأسعار",
+    "blog": "المدونة",
+    "about": "من نحن",
+    "bookConsultation": "احجز استشارة مجانية"
+  },
+  "footer": {
+    "tagline": "نبني مواقع تساعد الشركات على الحصول على عملاء أكثر.",
+    "rights": "جميع الحقوق محفوظة.",
+    "services": "الخدمات",
+    "company": "الشركة"
+  },
+  "cta": {
+    "bookConsultation": "احجز استشارة مجانية",
+    "viewWork": "شاهد أعمالنا",
+    "learnMore": "اعرف أكثر",
+    "contactUs": "تواصل معنا"
+  }
+}
